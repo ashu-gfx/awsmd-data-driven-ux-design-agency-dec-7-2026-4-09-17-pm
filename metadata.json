@@ -1,0 +1,6 @@
+{
+  "name": "Awsmd — Data-Driven UX & Design Agency",
+  "description": "San Francisco data-driven UX, 3D motion, and AI automation design agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
